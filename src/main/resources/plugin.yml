@@ -1,12 +1,14 @@
 name: AnarchiaSerca
-version: 1.0
+version: 1.0.0
 main: pl.anarchia.serca.AnarchiaSerca
 api-version: '1.21'
+author: KiwiHub.pl
+description: kiwihub.pl serca
+
 commands:
   anarchiczne:
-    description: Daje anarchiczne serca (tylko OP)
-    usage: /anarchiczne serca [ilość] [gracz]
-    aliases: [anarchiczneserca]
+    description: Dawanie serc (op)
+    usage: /anarchiczne <serca|zwykle> [ilosc] [gracz]
   wyplac:
-    description: Wypłaca serca do itemów
-    usage: /wyplac serca [ilość]
+    description: Wyplacanie serc
+    usage: /wyplac serca [ilosc]
